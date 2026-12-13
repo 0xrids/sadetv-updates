@@ -1,9 +1,9 @@
-33e7aa0ba311a604addac5ad2b5706c23d246f71d7c5e3465aa72facc7dfcbdcb439637987927c477d04d233031c51bee83dcfdad1b783ce13dd56529d39d6e0e713dcb8b8d31c3ed5fcde85d497769bbd3da906bc95ee976c066424e9dbab6e60bb80f0eb44d06f690b31fe7af910dc05aba162148a32590589f82399ec5a5b1afe4c2282d3a9e537d6a8d20af1140f7226882d7b6c183440d70e2f1214a896d664a96df97ddf3dbd77c2ed3495532bd3aad724a6fc90473598c850493484d5a5a252b0d93375d1c8c6d06534ec6abc9f1d6ac4ea578689e712e7a0d0b1cd4163b285935f3f732a620fd1bbf66fdcb7c9bdecbe44c1187b386813e15603455b
-SADE1	7	1.5.1	SadeTV151.apk	90b9b267bb69301977cb95d987ecfc86d7cf9e2b7f3b92a206cda45839264367	1	Uygulama ve kanal güncellemeleri, sorunlu yayın uyarısı ve önceki adrese dönüş.
+a785d641d3ca2c0ae1c3e16d8744ea536e3b7757ba5d534dad4fb171869dc7259d34b7d98f8d83d7389c92b307cc9d74703687ff00857c2b663605bac0932feb212e82123dcfa0bc1e90808d0905e1ec5d9a9ca51e2066df9b9e12e520c5861741bf65a88a945f881618f402499ef70af88f2f77844c3e807fb84209102d983362aa58f79dbbfaf774837697cac92286af72c350933e91cf8d16ff1aa06a4c523b9abfa457f1c6918c88cd5c3dee1b3d85d557f08c5e2643679d4f4d4c97727a34f1e9f894191c3ad3a788de748202d65dbc832c40e58cac7a224a30f3982206d964814e868fb00e1189c4672865f06d51c3d564ecff4f5ef636a4ac49f8045b
+SADE1	8	1.6	SadeTV16.apk	67e33fce0be0eb8279dcd96db42f499c682b3b61bf0d3a0b621bddb186520a6b	2	Akıllı tamponlama, yayın kesildiğinde yedek adrese geçiş ve canlı oynatma bilgileri.
 TRT 1	https://tv-trt1.medya.trt.com.tr/master.m3u8	Genel
 Kanal D	https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3	Genel
 TV8	https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3	Genel
-Show TV	https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8	Genel
+Show TV	https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8	Genel
 Kanal 7	https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8	Genel
 Beyaz TV	https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8	Genel
 TRT 2	https://tv-trt2.medya.trt.com.tr/master.m3u8	Belgesel ve kültür
@@ -22,7 +22,7 @@ TRT Müzik	https://tv-trtmuzik.medya.trt.com.tr/master.m3u8	Müzik
 TRT Avaz	https://tv-trtavaz.medya.trt.com.tr/master.m3u8	Genel
 TRT Türk	https://tv-trtturk.medya.trt.com.tr/master.m3u8	Genel
 ATV	https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8	Genel
-Star TV	https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3	Genel
+Star TV	https://dogus.daioncdn.net/startv/startv.m3u8?app=startv_web	Genel
 NOW	https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8	Genel
 a2	https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8	Genel
 360	https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8	Genel
